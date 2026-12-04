@@ -989,3 +989,12 @@ html[lang="ta"] .seo-top-kicker { letter-spacing: .02em; text-transform: none; f
   .seo-top-sub { font-size: .82rem; }
   .seo-cats-top .seo-cat-card { width: 190px; }
 }
+
+/* Home page: third tool card (seer & occasion lists) */
+.tool-card-ink { background: linear-gradient(140deg, #4a3a33, #26201d); box-shadow: 0 20px 40px -26px rgba(38,32,29,.75); }
+@media (min-width: 980px) {
+  .tool-cards { grid-template-columns: repeat(3, 1fr); }
+  .tool-card { align-items: flex-start; flex-wrap: wrap; }
+  .tool-card .tool-body { flex: 1 1 60%; }
+  .tool-card strong { font-size: 1.3rem; }
+}

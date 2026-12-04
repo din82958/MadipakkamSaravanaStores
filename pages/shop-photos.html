@@ -1,0 +1,67 @@
+<!-- Page content for shop-photos.html. Run "python tools/build_pages.py" after editing this file or index.html. -->
+  <!-- SHOP PHOTOS (photos + tags come from data/shop-photos.js, built by tools/build_shop_photos.py; UI in js/shop-photos.js) -->
+  <section class="section shop-photos" id="shop-photos">
+    <div class="container">
+      <div class="section-head cat-hero reveal">
+        <p class="kicker" data-ta="எங்கள் கடையின் உள்ளே">Inside our Medavakkam store</p>
+        <h1 data-ta="தேடுங்கள், கடையில் நேரில் பாருங்கள்">Search it. See it on our shelves.</h1>
+        <span class="cat-ornament" aria-hidden="true"><i></i><b></b><i></i></span>
+        <p class="section-sub" data-ta="எந்தப் பொருளையும் தமிழிலோ, ஆங்கிலத்திலோ, தங்கிலீஷிலோ தேடுங்கள். வருவதற்கு முன் எங்கள் கடையில் அது எப்படி இருக்கிறது என்று பாருங்கள்.">Search any product in Tamil, English or Tanglish and see how it looks on our shelves – before you visit.</p>
+      </div>
+
+      <div class="cat-panel sp-panel reveal">
+        <label class="cat-search">
+          <svg class="ico"><use href="#i-search"/></svg>
+          <span class="sr-only" data-ta="கடை புகைப்படங்களில் தேடுங்கள்">Search shop photos</span>
+          <input type="search" id="spQuery" autocomplete="off" enterkeyhint="search" spellcheck="false">
+          <button type="button" class="sp-clear" id="spClear" aria-label="Clear" hidden><svg class="ico"><use href="#i-x"/></svg></button>
+        </label>
+        <div class="sp-row">
+          <div class="fchips" id="spCats" role="group" aria-label="Category"></div>
+        </div>
+        <div class="sp-row">
+          <p class="cat-flabel" id="spTypesLabel" data-ta="பிரபலமானவை">Popular</p>
+          <div class="fchips" id="spTypes" role="group" aria-label="Popular products"></div>
+        </div>
+      </div>
+
+      <p class="cat-status" id="spStatus" aria-live="polite"></p>
+      <div class="sp-grid" id="spGrid"></div>
+      <div class="sp-empty" id="spEmpty" hidden>
+        <svg class="ico"><use href="#i-search"/></svg>
+        <p id="spEmptyMsg"></p>
+        <a class="btn btn-primary" id="spEmptyCta" href="catalogue.html"></a>
+      </div>
+      <div class="sp-sentinel" id="spSentinel" aria-hidden="true"></div>
+      <p class="cat-disclaimer" data-ta="புகைப்படங்கள் எங்கள் மேடவாக்கம் கடையிலிருந்து எடுக்கப்பட்டவை. இருப்பு மாறலாம் – உறுதிப்படுத்த WhatsApp-ல் கேளுங்கள்.">Photos are from our Medavakkam store. Stock changes – ask us on WhatsApp to confirm what is available today.</p>
+      <a class="page-crosslink reveal" href="catalogue.html">
+        <svg class="ico"><use href="#i-tag"/></svg>
+        <span><strong data-ta="விலை தெரிய வேண்டுமா?">Want to see prices?</strong>
+        <span data-ta="எங்கள் அனைத்து பொருட்களையும் விலையுடன் தேடுங்கள்.">Search all our items with prices.</span></span>
+        <svg class="ico"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Photo viewer -->
+  <dialog class="sp-viewer" id="spViewer" aria-label="Shop photo">
+    <div class="spv-stage">
+      <button type="button" class="spv-close" id="spvClose" aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button>
+      <button type="button" class="spv-nav spv-prev" id="spvPrev" aria-label="Previous"><svg class="ico"><use href="#i-left"/></svg></button>
+      <figure class="spv-fig"><img id="spvImg" alt="" decoding="async"></figure>
+      <button type="button" class="spv-nav spv-next" id="spvNext" aria-label="Next"><svg class="ico"><use href="#i-right"/></svg></button>
+    </div>
+    <aside class="spv-side">
+      <p class="kicker" id="spvFloor"></p>
+      <h2 id="spvTitle"></h2>
+      <p class="spv-sub" id="spvSub"></p>
+      <p class="cat-flabel" data-ta="இந்தப் புகைப்படத்தில்">In this photo</p>
+      <ul class="spv-items" id="spvItems"></ul>
+      <div class="spv-brands" id="spvBrands"></div>
+      <div class="spv-actions">
+        <a class="btn btn-primary" id="spvWa" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg><span data-ta="WhatsApp-ல் கேளுங்கள்">Ask on WhatsApp</span></a>
+        <a class="btn btn-outline" id="spvPrice" href="catalogue.html"><svg class="ico"><use href="#i-tag"/></svg><span data-ta="விலைகளைப் பாருங்கள்">See prices</span></a>
+        <a class="btn btn-outline" id="spvMap" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#i-nav"/></svg><span data-ta="கடைக்கு வழி">Directions to the store</span></a>
+      </div>
+    </aside>
+  </dialog>

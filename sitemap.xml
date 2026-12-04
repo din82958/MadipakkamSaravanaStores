@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://madipakkamsaravanastores.in/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://madipakkamsaravanastores.in/images/madipakkam/1.jpg</image:loc></image:image>
     <image:image><image:loc>https://madipakkamsaravanastores.in/images/medavakkam/1.jpg</image:loc></image:image>
@@ -14,12 +14,29 @@
   </url>
   <url>
     <loc>https://madipakkamsaravanastores.in/catalogue.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://madipakkamsaravanastores.in/shop-photos.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/475.webp</image:loc><image:title>Lunch box – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/473.webp</image:loc><image:title>Steel container – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/493.webp</image:loc><image:title>Steel container – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/142.webp</image:loc><image:title>Tiffin carrier – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/459.webp</image:loc><image:title>Colander / strainer – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/462.webp</image:loc><image:title>Spoon &amp; fork set – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/471.webp</image:loc><image:title>Lunch box – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/476.webp</image:loc><image:title>Lunch box – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/141.webp</image:loc><image:title>Tiffin carrier – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/349.webp</image:loc><image:title>Steel pot – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/466.webp</image:loc><image:title>Steel spoon – Medavakkam store</image:title></image:image>
+    <image:image><image:loc>https://madipakkamsaravanastores.in/images/shop/l/729.webp</image:loc><image:title>Basin – Medavakkam store</image:title></image:image>
+  </url>
+  <url>
     <loc>https://madipakkamsaravanastores.in/gift-finder.html</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

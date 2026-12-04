@@ -1,0 +1,7 @@
+# Python's cache from running the tools/ scripts – never needed on the website
+__pycache__/
+*.pyc
+
+# Editor / system files
+.DS_Store
+Thumbs.db

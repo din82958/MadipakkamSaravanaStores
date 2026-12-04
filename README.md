@@ -32,6 +32,11 @@ This is a simple static website. You don't need any software to run it: double-c
 | `tools/build_catalogue.py` | Turns the billing CSV into `js/catalogue-data.js` |
 | `css/mobile.css` | Phone tuning (most visitors use phones): bigger tap targets, compact sections, lighter fonts |
 | `tools/optimize_images.py` | Makes light WebP copies of the store photos (`<n>.webp`, `thumbs/<n>.webp`, `mini/<n>.webp`) |
+| `shop-photos.html` | **Shop photos** page – generated from `pages/shop-photos.html` (edit that one). Search the in-store photos in Tamil, English or Tanglish |
+| `js/shop-photos.js`, `css/shop-photos.css` | The search, scrolling gallery and photo viewer. The script also adds the "photos for your search" strip on the catalogue page |
+| `data/shop-photos.js` | Search index (product types, brands, which photo shows what) – **generated**, don't edit by hand |
+| `images/shop/t/`, `images/shop/l/` | Card photos (520 px) and viewer photos (1000 px) with the Saravana badge – **generated** |
+| `tools/build_shop_photos.py` | Rebuilds the images and the index from `tools/shop-photos/tags.json` + `dictionary.txt`. Then run `python tools/build_pages.py` |
 
 ## The catalogue and gift finder pages
 The home page shows two cards that open **catalogue.html** and **gift-finder.html**. The menu links, the "See all with prices" links on the category cards, the "Build a list" links on the occasion cards and **Search** in the phone bar all open these pages too. "My list" works on all three pages and keeps its items when moving between them.
@@ -219,3 +224,18 @@ After publishing, add the website link to both stores' Google Business Profiles.
 4. **Opening days:** the business details say both stores open 10:30 AM – 9:30 PM **every day**. If a store closes on any day, change `dayOfWeek` in `index.html`.
 5. Test at search.google.com/test/rich-results by pasting the published web address.
 6. **When the FAQ text changes,** update the matching FAQ answers in the business-details block at the top of `index.html`, so they match what customers see.
+
+## Shop photos (search the in-store photos)
+- Photos are the "with logo" copies from the `Medavakkam shop … / For Google Maps` and dated folders (one level above this folder). Pictures with people, hands or blurry shots are left out.
+- To add photos: add them to `tools/shop-photos/tags.json` (location, floor, products, brands, flags), then run `python tools/build_shop_photos.py` and `python tools/build_pages.py`. **Change `?v=2` to `?v=3` (in `js/shop-photos.js` and `tools/build_pages.py`) so visitors get the new index.**
+- To fix a name or add a Tamil/Tanglish spelling: edit `tools/shop-photos/dictionary.txt` (`id|english|tamil|tanglish|aliases|category`), then run the same two commands.
+
+### "See it on our shelves" photo strips
+
+`js/shop-photos.js` loads on every page and fills any `<div class="sp-rail"></div>` with a scrolling strip of shop photos (data is fetched lazily, only when the strip nears the screen).
+- No `data-cat` = mixed photos from all categories. `data-cat="steel"` = that category only (keys: steel, cookware, brass, pooja, appliances, bottles, storage, home, toys, other).
+- Already placed on: home page, every category page (automatic, from `tools/build_pages.py`), catalogue and gift-finder pages. Categories with fewer than 3 photos hide the strip.
+- Strip cards open `shop-photos.html?photo=<id>`; "See all" opens `shop-photos.html?cat=<key>`.
+- After changing `js/shop-photos.js`, bump `?v=` on its script tag in `index.html`, then run `python tools/build_pages.py`.
+
+On the catalogue page, each product card also gets a "See N photos in our store" link (added by `js/shop-photos.js`, matched from the product name; no link if no photo matches).

@@ -25,7 +25,7 @@ DOMAIN = 'https://madipakkamsaravanastores.in'   # same as the CNAME file
 BRAND = 'Madipakkam Saravana Stores'
 
 # Stylesheets combined into css/site.min.css, in this order (later files override earlier ones)
-CSS_FILES = ['style.css', 'v2.css', 'v3.css', 'animations.css', 'premium.css', 'texture.css', 'catalogue.css', 'mobile.css']
+CSS_FILES = ['style.css', 'v2.css', 'v3.css', 'animations.css', 'premium.css', 'texture.css', 'catalogue.css', 'shop-photos.css', 'mobile.css']
 
 PAGES = {
     'catalogue': {
@@ -33,6 +33,12 @@ PAGES = {
         'description': '2,000+ steel vessels, brass, pooja items, cookware, plastics and appliances with prices at '
                        'Madipakkam Saravana Stores, Chennai. Make a list, send it on WhatsApp.',
         'crumb': 'Catalogue',
+    },
+    'shop-photos': {
+        'title': 'Shop Photos – See Our Vessels &amp; Kitchenware In Store | Madipakkam Saravana Stores',
+        'description': 'Search 800+ real photos from our Medavakkam store, Chennai – steel vessels, brass, cookware, appliances, '
+                       'plastics and more. Search in Tamil, English or Tanglish and see it on our shelves before you visit.',
+        'crumb': 'Shop Photos',
     },
     'gift-finder': {
         'title': 'Seer Varisai &amp; Occasion Lists | Madipakkam Saravana Stores',
@@ -329,6 +335,7 @@ def category_page(c, items, built, by_cat):
         <div class="fchips">{chips}</div>
         {PRICE_NOTE}
       </div>
+      <div class="sp-rail reveal" data-cat="{key}"></div>
       <h2 class="seo-h2 seo-list-title">All {esc(h1_plain.lower())} with prices <small>· {n} items, updated {date.fromisoformat(built).strftime('%d %b %Y')}</small></h2>
       <nav class="seo-az" aria-label="Jump to letter">{az}</nav>
       <div class="seo-list">
@@ -367,10 +374,22 @@ def file_date(path):
     return date.fromtimestamp(os.path.getmtime(os.path.join(SITE, path))).isoformat()
 
 
+def shop_photo_images(n=12):
+    """A few shop photos for the image sitemap (the first ones in the gallery)."""
+    try:
+        raw = open(os.path.join(SITE, 'data', 'shop-photos.js'), encoding='utf-8').read()
+        data = json.loads(raw[raw.index('=') + 1:].rstrip().rstrip(';'))
+    except (OSError, ValueError):
+        return ''
+    return ''.join(f'\n    <image:image><image:loc>{DOMAIN}/images/shop/l/{p[0]}.webp</image:loc>'
+                   f'<image:title>{html.escape(data["types"][p[2]][0])} – Medavakkam store</image:title></image:image>' for p in data['photos'][:n])
+
+
 def write_sitemap(built, by_cat):
     images = ['madipakkam/1.jpg', 'medavakkam/1.jpg', 'medavakkam/10.jpg', 'medavakkam/3.jpg', 'madipakkam/4.jpg', 'madipakkam/13.jpg']
     rows = [('', file_date('index.html'), '1.0', ''.join(f'\n    <image:image><image:loc>{DOMAIN}/images/{i}</image:loc></image:image>' for i in images)),
             ('catalogue.html', max(built, file_date('pages/catalogue.html')), '0.9', ''),
+            ('shop-photos.html', max(file_date('data/shop-photos.js'), file_date('pages/shop-photos.html')), '0.8', shop_photo_images()),
             ('gift-finder.html', file_date('pages/gift-finder.html'), '0.8', '')]
     rows += [(f'{c["slug"]}.html', built, '0.8', '') for c in CATEGORIES if by_cat.get(c['key'])]
     body = '\n'.join(f'''  <url>
@@ -399,7 +418,7 @@ def main():
         content = content.replace('      <!-- CATEGORY LINKS: filled in by tools/build_pages.py -->', category_links(by_cat, featured=True))
         ld = {'@context': 'https://schema.org', '@graph': [
             crumbs_ld([('Home', ''), (meta['crumb'], f'{name}.html')]),
-            {'@type': 'CollectionPage' if name == 'catalogue' else 'WebPage', '@id': f'{DOMAIN}/{name}.html',
+            {'@type': 'CollectionPage' if name in ('catalogue', 'shop-photos') else 'WebPage', '@id': f'{DOMAIN}/{name}.html',
              'url': f'{DOMAIN}/{name}.html', 'name': html.unescape(meta['title']),
              'description': html.unescape(meta['description']), 'inLanguage': 'en-IN',
              'isPartOf': {'@type': 'WebSite', 'name': BRAND, 'url': f'{DOMAIN}/'},
@@ -408,7 +427,10 @@ def main():
         if name == 'catalogue':
             ld['@graph'][1]['hasPart'] = [{'@type': 'CollectionPage', 'name': html.unescape(c['h1']), 'url': f'{DOMAIN}/{c["slug"]}.html'}
                                           for c in CATEGORIES if by_cat.get(c['key'])]
-        write_page(name, meta['title'], meta['description'], content, index, extra_head=ld_json(ld))
+        extra = ld_json(ld)
+        if name == 'shop-photos':   # start fetching the photo index at once, then run the page script after the page has loaded
+            extra += '  <link rel="preload" href="data/shop-photos.js?v=3" as="script">\n'
+        write_page(name, meta['title'], meta['description'], content, index, extra_head=extra)
 
     for c in CATEGORIES:
         items = by_cat.get(c['key'])

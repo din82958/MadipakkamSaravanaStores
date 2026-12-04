@@ -68,6 +68,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&family=Anek+Tamil:wght@500;600;700&family=Mukta+Malar:wght@400;500;600;700&display=swap"></noscript>
   <!-- All of css/*.css in one file – built by tools/build_pages.py (edit the separate files, then run it) -->
   <link rel="stylesheet" href="css/site.min.css">
+  <script src="js/shop-photos.js?v=10" defer></script>
   <script>
     (function () {
       var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
@@ -300,10 +301,9 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="index.html#categories" data-ta="பொருட்கள்">Categories</a>
       <a href="catalogue.html" data-ta="தேடுங்கள்">Search items</a>
+      <a href="shop-photos.html" data-ta="கடை புகைப்படங்கள்">Shop photos</a>
       <a href="index.html#occasions" data-ta="விசேஷங்கள்">Occasions</a>
       <a href="gift-finder.html" aria-current="page" data-ta="சீர் & விசேஷப் பட்டியல்">Seer &amp; Occasion Lists</a>
-      <a href="index.html#gallery" data-ta="புகைப்படங்கள்">Gallery</a>
-      <a href="index.html#legacy" data-ta="எங்கள் பாரம்பரியம்">Our Legacy</a>
       <a href="index.html#stores" data-ta="கடைகள்">Stores</a>
       <div class="nav-extra">
         <p class="nav-title" data-ta="பொருட்கள் வாரியாக">Shop by category</p>
@@ -363,6 +363,7 @@
         </div>
         <div class="gf-result" id="gfResult" aria-live="polite"></div>
       </div>
+      <div class="sp-rail reveal"></div>
       <a class="page-crosslink reveal" href="catalogue.html">
         <svg class="ico"><use href="#i-search"/></svg>
         <span><strong data-ta="குறிப்பிட்ட பொருள் தேடுகிறீர்களா?">Looking for something specific?</strong>

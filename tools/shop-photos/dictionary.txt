@@ -1,0 +1,131 @@
+id|english|tamil|tanglish|aliases|cat
+steel_plate|Steel plate|ஸ்டீல் தட்டு|steel thattu|plate,thatu,dinner plate,abishega plate|steel
+steel_bowl|Steel bowl|ஸ்டீல் கிண்ணம்|steel kinnam|bowl,katori,vati,vatti|steel
+steel_tumbler|Steel tumbler|ஸ்டீல் டம்ளர்|steel tumbler|tumbler,dumbler,glass|steel
+dabara_set|Dabara set|டபரா டம்ளர் செட்|dabara tumbler set|dabara,davara|steel
+steel_container|Steel container|ஸ்டீல் டப்பா|steel dabba|container,dabba,airtight container|steel
+steel_canister|Steel canister with window|ஜன்னல் ஸ்டீல் டப்பா|window dabba|canister,glass window box|steel
+steel_tiffin|Tiffin carrier|டிபன் கேரியர்|tiffin carrier|carrier,sambar carrier,tiffin box|steel
+lunch_box|Lunch box|லஞ்ச் பாக்ஸ்|lunch box|tiffin box,kids lunch box,insulated lunch box|steel
+casserole|Casserole / hot box|கேசரோல்|casserole|hot pot,hotbox,hot case,hot pack|steel
+steel_pot|Steel pot|ஸ்டீல் பாத்திரம்|steel paathiram|pot,pathram,stock pot,milk pot|steel
+steel_kadai|Steel kadai|ஸ்டீல் கடாய்|steel kadai|kadhai,wok,kadai|steel
+tea_kettle|Tea kettle|டீ கெட்டில்|tea kettle|kettle,tea pot|steel
+milk_can|Milk can|பால் கேன்|paal can|milk can,milk pot|steel
+steel_spoon|Steel spoon|ஸ்டீல் கரண்டி|steel karandi|spoon,ladle,karandi|steel
+steel_tray|Tray|ட்ரே|tray|serving tray,plate tray|steel
+steel_lid|Lid|மூடி|moodi|lid,cover|steel
+colander|Colander / strainer|வடிகட்டி|vadikatti|strainer,vadi katti,colanders|steel
+basin|Basin|பேசின்|basin|basins|steel
+steel_bucket|Steel bucket|ஸ்டீல் வாளி|steel baldi|bucket,balti,hanging bucket,valti|steel
+steel_drum|Storage drum|சேமிப்பு டிரம்|storage drum|drum,steel drum|steel
+dish_rack|Dish rack|தட்டு ரேக்|plate rack|dish rack,plate stand,utensil rack|steel
+cutlery_stand|Cutlery stand|ஸ்பூன் ஸ்டாண்ட்|spoon stand|cutlery holder,ladle stand|steel
+kitchen_rack|Kitchen rack|கிச்சன் ரேக்|kitchen rack|rack,steel rack,wall rack,vegetable rack,corner rack,trolley|home
+wire_basket|Wire basket|கம்பி கூடை|kambi koodai|basket,steel basket,fruit basket,koodai|home
+cloth_stand|Cloth drying stand|துணி காய வைக்கும் ஸ்டாண்ட்|thuni kaaya stand|drying stand,cloth stand,dry stand|home
+shoe_rack|Shoe rack|ஷூ ரேக்|shoe rack|chappal stand,footwear rack|home
+plant_stand|Plant / pot stand|செடி ஸ்டாண்ட்|plant stand|pot stand,steel stand,stand|home
+pressure_cooker|Pressure cooker|பிரஷர் குக்கர்|pressure cooker|cooker,kukker|cookware
+idli_cooker|Idli cooker|இட்லி குக்கர்|idli cooker|idli pot,idli kudam|cookware
+idli_plate|Idli plate|இட்லி தட்டு|idli thattu|idli mould|cookware
+biryani_pot|Biryani pot|பிரியாணி பானை|biryani pot|triply pot,solitaire,handi|cookware
+dosa_tawa|Dosa tawa|தோசைக்கல்|dosa kal|tawa,tava,dosa pan,thavva|cookware
+paniyaram_pan|Paniyaram pan|பணியாரக் கல்|paniyaram kal|appe pan,paniyaram chatti,kuzhi paniyaram|cookware
+nonstick_pan|Non-stick pan|நான்ஸ்டிக் பேன்|non-stick pan|frying pan,fry pan,nonstick|cookware
+nonstick_set|Non-stick cookware set|நான்ஸ்டிக் செட்|non-stick set|cookware set,gift set|cookware
+iron_kadai|Iron kadai|இரும்பு கடாய்|irumbu kadai|iron wok,kadhai|cookware
+cast_iron|Cast iron cookware|வார்ப்பிரும்பு பாத்திரம்|cast iron|tadka pan,skillet|cookware
+aluminium_pot|Aluminium pot|அலுமினிய பாத்திரம்|aluminium paathiram|aluminium vessel,aluminum,adukku,aduku,sombu|cookware
+aluminium_plate|Aluminium plate / basin|அலுமினிய தட்டு|aluminium thattu|aluminium basin,plate|cookware
+moulds|Moulds and ladles|அச்சு|achu|kulfi mould,achu murukku,mold|cookware
+stone_grinder|Stone grinder|ஆட்டுக்கல்|aattukal|ammi,attukal,ammikal,stone slab,roller|cookware
+kal_ural|Stone mortar (kal ural)|கல் உரல்|kal ural|ural,marble mortar,pestle,ularal|cookware
+kitchen_knife|Kitchen knife|கத்தி|kathi|knife,chopper,cleaver,aruvamanai,vettu kathi|cookware
+chopping_board|Chopping board|வெட்டும் பலகை|cutting board|board,chopping,manai,wooden manai|cookware
+kitchen_tool|Kitchen tools|சமையலறை பொருட்கள்|kitchen tools|gadgets,grater,peeler,spatula,ladle,turner,whisk,funnel|cookware
+rolling_pin|Rolling pin|சப்பாத்தி கட்டை|chapathi kattai|belan,rolling board,chakla|cookware
+silicone_mat|Silicone baking mat|சிலிகான் மேட்|silicone mat|baking mat|cookware
+wet_grinder|Wet grinder|கிரைண்டர்|wet grinder|grinder,ultra grinder,table top grinder|appliances
+mixer_grinder|Mixer grinder|மிக்ஸி|mixie|mixer,mixer grinder,blender,mixi,jar|appliances
+gas_stove|Gas stove|கேஸ் அடுப்பு|gas stove|stove,adupu,burner,2 burner,3 burner|appliances
+gas_stove_stand|Gas stove stand|அடுப்பு ஸ்டாண்ட்|adupu stand|stove stand|appliances
+induction|Induction cooktop|இண்டக்ஷன் அடுப்பு|induction stove|cooktop,induction|appliances
+rice_cooker|Rice cooker|ரைஸ் குக்கர்|rice cooker|electric cooker|appliances
+electric_kettle|Electric kettle|எலக்ட்ரிக் கெட்டில்|electric kettle|kettle,egg boiler,multi cooker|appliances
+coffee_maker|Coffee maker|காபி மேக்கர்|coffee maker|coffee machine|appliances
+toaster|Toaster / OTG|டோஸ்டர்|toaster|oven,otg,griller,sandwich maker|appliances
+water_heater|Water heater|வாட்டர் ஹீட்டர்|water heater|geyser,heater|appliances
+fan|Fan|மின்விசிறி|fan|ceiling fan,table fan,pedestal fan,vishiri|appliances
+iron_box|Electric iron|இஸ்திரி பெட்டி|iron box|iron,electric iron,istri|appliances
+steel_bottle|Steel water bottle|ஸ்டீல் தண்ணீர் பாட்டில்|steel bottle|water bottle,bottle,thermosteel|bottles
+flask|Flask|ஃபிளாஸ்க்|flask|milton,cello,hot flask,vacuum flask|bottles
+kids_bottle|Kids bottle|குழந்தைகள் பாட்டில்|kids bottle|sipper,school bottle,baby bottle,feeding bottle|bottles
+glass_bottle|Glass bottle|கண்ணாடி பாட்டில்|glass bottle|oil bottle,jug|bottles
+shaker|Shaker bottle|ஷேக்கர்|shaker bottle|gym bottle|bottles
+oil_dispenser|Oil dispenser|எண்ணெய் டிஸ்பென்சர்|oil dispenser|oil bottle|storage
+glass_jar|Glass jar|கண்ணாடி ஜாடி|glass jar|storage jar,jar|storage
+ceramic_jar|Ceramic jar|பீங்கான் ஜாடி|ceramic jar|pickle jar,bharani,jaadi|storage
+plastic_container|Plastic container|பிளாஸ்டிக் டப்பா|plastic dabba|container,airtight,storage box|storage
+spice_box|Spice box / masala dabba|மசாலா டப்பா|masala dabba|spice jar,masala box,anjarai petti|storage
+plastic_bucket|Plastic bucket / tub|பிளாஸ்டிக் வாளி|plastic baldi|bucket,tub|storage
+plastic_basket|Plastic basket|பிளாஸ்டிக் கூடை|plastic koodai|basket,laundry basket,storage basket|storage
+plastic_drum|Plastic drum|பிளாஸ்டிக் டிரம்|plastic drum|water drum,barrel|storage
+plastic_kudam|Plastic kudam|பிளாஸ்டிக் குடம்|plastic kudam|kudam,pot|storage
+plastic_chair|Plastic chair|பிளாஸ்டிக் நாற்காலி|plastic chair|chair,kids chair,nagarkali|home
+stool|Stool|ஸ்டூல்|stool|plastic stool,step stool,wooden stool|home
+folding_table|Folding table|மடக்கு மேஜை|folding table|table,mesai|home
+folding_cot|Folding cot|மடக்கு கட்டில்|folding cot|cot,kattil|home
+ladder|Step ladder|ஏணி|step ladder|ladder,eni|home
+mattress|Mattress|மெத்தை|mattress|bed,foam,cotton mattress,methai|home
+pillow|Pillow / cushion|தலையணை|pillow|cushion,thalayani,cervical|home
+door_mat|Door mat|கால் மிதியடி|door mat|floor mat,kaal mithi,mithiyadi|home
+mat|Mat|பாய்|paai|grass mat,mat roll,plastic mat,table mat|home
+dustbin|Dustbin|குப்பைத் தொட்டி|dustbin|trash can,bin,kuppai thotti|home
+broom|Broom|துடைப்பம்|thudaippam|broom stick,tudappam,chendu|home
+mop|Mop / wiper|மாப்|mop|mop stick,spin mop,wiper,floor wiper|home
+cleaning_brush|Cleaning brush|பிரஷ்|cleaning brush|brush,toilet brush,scrubber|home
+cleaning_product|Cleaning products|சுத்தம் செய்யும் பொருட்கள்|cleaning products|cleaner,phenyl,detergent,liquid|home
+cloth_hanger|Cloth hanger / clips|ஹேங்கர்|hanger|clips,cloth clips|home
+ironing_board|Ironing board|இஸ்திரி மேஜை|ironing board|istri board|home
+bathroom_shelf|Bathroom accessories|பாத்ரூம் ஸ்டாண்ட்|bathroom shelf|hooks,soap dish,wall hook,shelf|home
+mirror|Mirror|கண்ணாடி|mirror|kannadi|home
+drawer_unit|Drawer unit|டிராயர்|drawer|plastic drawer,cabinet|home
+flower_pot|Flower pot / planter|பூந்தொட்டி|flower pot|planter,thotti|home
+food_cover|Food cover|உணவு மூடி|food cover|mesh cover|home
+wall_clock|Wall clock|சுவர் கடிகாரம்|wall clock|clock|home
+melamine|Melamine ware|மெலமைன் பாத்திரம்|melamine|melamine plate,melamine bowl,melamine tray|home
+serving_bowl|Serving bowl / dish|பரிமாறும் கிண்ணம்|serving bowl|serving dish,fruit bowl,glass bowl|home
+glass_tumbler|Glass tumbler set|கண்ணாடி டம்ளர்|glass tumbler|glass set,dessert cup,glassware|home
+ceramic_mug|Mug / cup|கப்|mug|cup,ceramic mug,coffee mug,tea cup|home
+dinner_set|Dinner set|டின்னர் செட்|dinner set|ceramic plate,plate set|home
+gift_item|Gift item|பரிசு பொருள்|gift item|gift set,gift box,return gift|home
+decor|Decor / figurine|அலங்கார பொருள்|decor|figurine,showpiece,lucky bamboo,piggy bank,photo frame|home
+brass_vilakku|Brass lamp (vilakku)|பித்தளை விளக்கு|brass vilakku|kuthu vilakku,deity lamp,deepam,lamp,deepa|brass
+agal_vilakku|Agal vilakku|அகல் விளக்கு|agal vilakku|agal,clay lamp|pooja
+brass_pot|Brass pot|பித்தளை பானை|brass paanai|brass vessel,brass pathram,kudam,sombu|brass
+brass_plate|Brass plate / tumbler|பித்தளை தட்டு|brass thattu|brass tumbler,brass tray|brass
+copper_vessel|Copper vessel|செம்பு பாத்திரம்|sembu paathiram|copper pot,copper bottle,copper spoon,tamba,copper tumbler|brass
+pooja_item|Pooja items|பூஜை பொருட்கள்|pooja items|pooja,rangoli,aarathi,kumkum,agarbathi stand,god frame,idol|pooja
+toys|Toys / board games|பொம்மைகள்|toys|games,board game,kids toys|toys
+store_view|Store view|கடை காட்சி|store view|aisle,shop,billing counter|other
+bedding|Bedding / quilt|போர்வை|porvai|blanket,bedsheet,quilt,razai,bed sheet|home
+plastic_jug|Plastic jug / mug|பிளாஸ்டிக் ஜக்|plastic jug|mug,jug,plastic tumbler,water jug,mug cup|storage
+plastic_table|Plastic table|பிளாஸ்டிக் மேஜை|plastic table|stackable table,garden table|home
+organizer|Organizer / caddy|ஆர்கனைசர்|organizer|caddy,kitchen organizer,storage organizer|storage
+milk_box|Milk box|பால் பெட்டி|paal box|gate milk box,milk delivery box|home
+measuring_jug|Measuring jug|அளவு ஜக்|measuring jug|measuring cup,measuring spoon|cookware
+dustpan|Dustpan|குப்பை அள்ளி|kuppai alli|dust pan,garbage scoop|home
+coffee_filter|Coffee filter|காபி ஃபில்டர்|coffee filter|filter coffee,decoction maker,kaapi filter|steel
+coconut_scraper|Coconut scraper|தேங்காய் துருவி|thengai thuruvi|coconut grater,scrapper,thuruvi|cookware
+mess_tray|Mess tray / compartment plate|மெஸ் தட்டு|mess thattu|compartment plate,partition plate,thali,mess tray|steel
+paper_cups|Paper cups / disposables|பேப்பர் கப்|paper cup|disposable cups,disposable plates|home
+fridge_bottle|Fridge water bottle|பிரிட்ஜ் பாட்டில்|fridge bottle|plastic water bottle,fridge water bottle|bottles
+vegetable_trolley|Vegetable trolley rack|காய்கறி ரேக்|kaikari rack|fruit trolley,veg rack,vegetable basket|home
+steel_handi|Steel handi / lota|ஸ்டீல் ஹண்டி|steel handi|lota,handi,serving handi|steel
+cutlery_set|Spoon & fork set|ஸ்பூன் ஃபோர்க் செட்|spoon fork set|cutlery,fork,table spoon|steel
+veg_cutter|Vegetable cutter / chopper|காய்கறி நறுக்கி|kaikari narukki|chopper,slicer,pizza cutter,peeler|cookware
+steamer|Steamer / multi-kadai|ஸ்டீமர்|steamer|multi kadai,momos steamer,idli steamer|cookware
+airpot|Airpot / carafe flask|ஏர்பாட்|airpot|carafe,pump flask,thermos jug|bottles
+anodised|Hard anodised cookware|ஹார்ட் அனோடைஸ்ட் பாத்திரம்|hard anodised|induction base,black pot,anodised pot|cookware
+kulfi_mould|Kulfi mould|குல்ஃபி அச்சு|kulfi achu|kulfi mold,ice cream mould|cookware

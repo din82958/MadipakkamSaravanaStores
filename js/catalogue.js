@@ -510,9 +510,10 @@
   // "My list" works on every page.
   const onCatalogue = !!els.grid;
   const onFinder = !!els.gfOcc;
+  const onShopPhotos = !!document.getElementById('spGrid');   // shop-photos.html has its own ?q= search
   const params = new URLSearchParams(location.search);
   // Older ad links pointed at the home page (index.html?q=… / ?kit=…) – send them to the right page
-  if (!onCatalogue && (params.get('q') || params.get('cat'))) { location.replace('catalogue.html' + location.search); return; }
+  if (!onCatalogue && !onShopPhotos && (params.get('q') || params.get('cat'))) { location.replace('catalogue.html' + location.search); return; }
   if (!onFinder && params.get('kit')) { location.replace('gift-finder.html' + location.search); return; }
   if (!els.sheet) return;
 
