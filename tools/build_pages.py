@@ -40,6 +40,12 @@ PAGES = {
                        'plastics and more. Search in Tamil, English or Tanglish and see it on our shelves before you visit.',
         'crumb': 'Shop Photos',
     },
+    'return-policy': {
+        'title': 'Return &amp; Exchange Policy | Madipakkam Saravana Stores',
+        'description': 'Return and exchange policy of Madipakkam Saravana Stores, Chennai: no returns for change of mind; '
+                       'damaged or wrong items must be reported within 3 days.',
+        'crumb': 'Return Policy',
+    },
     'gift-finder': {
         'title': 'Seer Varisai &amp; Occasion Lists | Madipakkam Saravana Stores',
         'description': 'Seer varisai, housewarming, return gifts and festival lists within your budget, from real items '
